@@ -1,0 +1,36 @@
+[33mcommit 9800061559a4cd9820295fc4cd2f2f1d838161c5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: jaruwitsa-code <jaruwit.sa@ku.th>
+Date:   Thu Dec 31 17:14:04 2026 +0700
+
+    use index.html template
+
+[33mcommit 212aaa1bb0ab58ad67a3267afff9115700171591[m
+Author: jaruwitsa-code <jaruwit.sa@ku.th>
+Date:   Thu Dec 31 17:09:14 2026 +0700
+
+    rename hello_world to index
+
+[33mcommit c90d8c584ea6591199d7dc781a92e80b3d934691[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: jaruwitsa-code <jaruwit.sa@ku.th>
+Date:   Thu Dec 31 17:06:43 2026 +0700
+
+    add /hello/ route
+
+[33mcommit e3c7b20476e710107f7d49ad782f2e4a1d6731eb[m
+Merge: f4aa6e5 8839c5e
+Author: jaruwitsa-code <jaruwit.sa@ku.th>
+Date:   Thu Dec 31 17:01:11 2026 +0700
+
+    Merge main and resolve .gitignore conflict
+
+[33mcommit f4aa6e55019c25542f7663d1eac449e6e8713b7e[m[33m ([m[1;31morigin/master[m[33m)[m
+Author: jaruwitsa-code <jaruwit.sa@ku.th>
+Date:   Thu Dec 31 16:55:10 2026 +0700
+
+    first hello page
+
+[33mcommit 8839c5ea102153b5199ac1d2833ae01c42163720[m
+Author: jaruwitsa-code <jaruwit.sa@ku.th>
+Date:   Fri Dec 25 15:50:55 2026 +0700
+
+    first hello page
